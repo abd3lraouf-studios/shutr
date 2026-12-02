@@ -2,6 +2,14 @@
 
 All notable changes to Shutr, formerly FrameLatch. Versions follow [Semantic Versioning](https://semver.org).
 
+## [0.10.0] - 2026-12-02
+
+- **Capture History** keeps your last 50 captures on this computer. Open it from the menu bar (tray on Windows) or give it a shortcut in Settings → Hotkeys. Type to filter by day, time, kind, or size, press `Enter` to copy, `⌘1`–`⌘9` to copy one of the first nine, `⌘E` to edit, `⌘P` to pin, and `⌘⌫` to delete. On Windows and Linux use `Ctrl`, and `Ctrl+Delete` to delete. **Keep capture history** in Settings → General turns it off.
+- On Windows, the tray menu and a pin's menu follow Shutr's dark or light appearance instead of always being light.
+- The editor's ☰ menu shows an icon beside every command, and the tray's More, Recent Edits, and Thumbnails submenus have icons. Delayed captures use a timer icon, and Capture Active Window has its own.
+- Settings: dropdowns have a visible box, **Record** in Hotkeys is a real button and the clear buttons line up, the toolbar tool chips are larger, and the S3 fields show examples.
+- Capture History's rows and Settings pages ease in, and the selection fades to the next row. Turning on Reduce Motion in the system settings turns this off.
+
 ## [0.9.1] - 2026-11-21
 
 - Checking for updates no longer fails with “curl: (56) … 403” on a shared connection, such as a VPN or iCloud Private Relay. Shutr reads the update from the release itself instead of GitHub’s rate-limited API. Copies on 0.9.0 or earlier may need to try again after an hour, or install this version from the release page.

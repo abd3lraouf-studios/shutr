@@ -31,6 +31,12 @@ When cards overlap, click the stack count to bring another capture forward. The 
 
 In the editor, `Esc` copies and closes, `⌘C` does the same, and `⇧⌘C` copies and keeps the editor open. `⌘S` saves to the configured folder, which starts out as the Desktop. **Save Image As** uses the filename and format you choose (`.png`, `.jpg`, or `.jpeg`). Later saves update that file. The File name setting supports `%Y`, `%m`, `%d`, `%H`, `%M`, and `%S` for the date and time.
 
+## Capture history
+
+**Capture History…** in the menu bar (tray on Windows) lists your last 50 captures, newest first. Type to filter by day, time, kind, or size. `↑` and `↓` pick a capture, `Enter` copies it and closes the list, and `⌘1` to `⌘9` copy the first nine directly. `⌘E` opens the selected capture in the editor, `⌘P` pins it, and `⌘⌫` deletes it. Clicking another window closes the list. On Windows and Linux, use `Ctrl` for `⌘` and `Ctrl+Delete` to delete.
+
+Captures are stored on this computer only, next to Shutr's settings file. Turn off **Keep capture history** in Settings → General to stop adding them, and use **Clear All** in the list to delete the ones already kept. You can assign a shortcut to Capture History in Settings → Hotkeys.
+
 ## Editing
 
 Each tool has a letter: `V` select and crop, `A` arrow, `T` text, `R` rectangle, `O` oval, `L` line, `D` pen, `H` highlighter, `C` counter, `B` blur and erase, `S` spotlight, `M` magnifier.
